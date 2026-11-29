@@ -1,0 +1,34 @@
+# Conda environment for the R analysis (R/, run_all.R, and
+# `bash example/run_example.sh analysis`), from the Bracken reports onwards.
+# Create with:  conda env create -f envs/ranalysis.yml
+# then install CoDaSeq, which is only on GitHub:
+#   conda run -n ranalysis Rscript envs/install_codaseq.R
+# Use with:     conda activate ranalysis
+# Versions are left to the solver; the versions used in the thesis are listed in
+# README.md, "Requirements".
+name: ranalysis
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults          # never mix in Anaconda's 'defaults' channel
+dependencies:
+  - r-base
+  - bioconductor-phyloseq
+  - bioconductor-maaslin2
+  - r-mgcv
+  - r-vegan
+  - r-factominer
+  - r-zcompositions
+  - r-dplyr
+  - r-ggplot2
+  - r-patchwork
+  - r-polychrome
+  - r-ggokabeito
+  - r-remotes             # installs CoDaSeq from GitHub
+  - bioconductor-aldex2   # CoDaSeq dependencies
+  - r-car
+  - r-gridbase
+  - r-viridis
+  - r-directlabels=2025.6.24   # ALDEx2 dependency; the 2026 builds ship an x86-64-only
+                               # library and fail to load on ARM64 (e.g. Apple Silicon VMs)
+  - kraken-biom=1.2.0     # Bracken reports -> BIOM (R/01_build_phyloseq.R)

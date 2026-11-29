@@ -1,0 +1,37 @@
+100.00	1024	0	R	1	root
+100.00	1024	0	D	100	  Bacteria
+65.14	667	0	P	115	    Actinomycetota
+48.05	492	0	C	116	      Actinomycetes
+48.05	492	0	O	117	        Actinomycetales
+48.05	492	0	F	118	          Bifidobacteriaceae
+48.05	492	0	G	119	            Bifidobacterium
+45.70	468	468	S	120	              Bifidobacterium vaginale
+1.37	14	14	S	121	              Bifidobacterium swidsinskii
+0.98	10	10	S	123	              Bifidobacterium sp947292085
+17.09	175	0	C	124	      Coriobacteriia
+17.09	175	0	O	125	        Coriobacteriales
+17.09	175	0	F	126	          Atopobiaceae
+17.09	175	0	G	127	            Fannyhessea
+17.09	175	175	S	128	              Fannyhessea vaginae
+16.31	167	0	P	101	    Bacillota
+16.31	167	0	C	102	      Bacilli
+16.31	167	0	O	103	        Lactobacillales
+13.28	136	0	F	112	          Streptococcaceae
+13.28	136	0	G	113	            Streptococcus
+13.28	136	136	S	114	              Streptococcus agalactiae
+3.03	31	0	F	104	          Lactobacillaceae
+3.03	31	0	G	105	            Lactobacillus
+3.03	31	31	S	107	              Lactobacillus iners
+9.86	101	0	P	142	    Bacillota_C
+9.86	101	0	C	143	      Negativicutes
+9.86	101	0	O	144	        Veillonellales
+9.86	101	0	F	145	          Megasphaeraceae
+9.86	101	0	G	146	            Megasphaera
+9.86	101	101	S	147	              Megasphaera lornae
+8.69	89	0	P	129	    Bacteroidota
+8.69	89	0	C	130	      Bacteroidia
+8.69	89	0	O	131	        Bacteroidales
+8.69	89	0	F	132	          Bacteroidaceae
+8.69	89	0	G	133	            Prevotella
+6.05	62	62	S	135	              Prevotella bivia
+2.64	27	27	S	134	              Prevotella amnii

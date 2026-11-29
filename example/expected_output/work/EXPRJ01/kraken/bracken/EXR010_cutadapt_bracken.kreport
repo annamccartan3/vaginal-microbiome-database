@@ -1,0 +1,50 @@
+100.00	1327	0	R	1	root
+96.76	1284	0	D	100	  Bacteria
+58.10	771	0	P	115	    Actinomycetota
+39.11	519	0	C	116	      Actinomycetes
+39.11	519	0	O	117	        Actinomycetales
+39.11	519	0	F	118	          Bifidobacteriaceae
+39.11	519	0	G	119	            Bifidobacterium
+22.61	300	300	S	120	              Bifidobacterium vaginale
+7.91	105	105	S	122	              Bifidobacterium leopoldii
+6.18	82	82	S	123	              Bifidobacterium sp947292085
+2.41	32	32	S	121	              Bifidobacterium swidsinskii
+18.99	252	0	C	124	      Coriobacteriia
+18.99	252	0	O	125	        Coriobacteriales
+18.99	252	0	F	126	          Atopobiaceae
+18.99	252	0	G	127	            Fannyhessea
+18.99	252	252	S	128	              Fannyhessea vaginae
+21.70	288	0	P	101	    Bacillota
+21.70	288	0	C	102	      Bacilli
+21.70	288	0	O	103	        Lactobacillales
+19.67	261	0	F	104	          Lactobacillaceae
+19.67	261	0	G	105	            Lactobacillus
+19.67	261	261	S	107	              Lactobacillus iners
+2.03	27	0	F	112	          Streptococcaceae
+2.03	27	0	G	113	            Streptococcus
+2.03	27	27	S	114	              Streptococcus agalactiae
+8.82	117	0	P	136	    Fusobacteriota
+8.82	117	0	C	137	      Fusobacteriia
+8.82	117	0	O	138	        Fusobacteriales
+8.82	117	0	F	139	          Leptotrichiaceae
+8.82	117	0	G	140	            Sneathia
+8.82	117	117	S	141	              Sneathia vaginalis
+7.08	94	0	P	142	    Bacillota_C
+7.08	94	0	C	143	      Negativicutes
+7.08	94	0	O	144	        Veillonellales
+7.08	94	0	F	145	          Megasphaeraceae
+7.08	94	0	G	146	            Megasphaera
+7.08	94	94	S	147	              Megasphaera lornae
+1.06	14	0	P	129	    Bacteroidota
+1.06	14	0	C	130	      Bacteroidia
+1.06	14	0	O	131	        Bacteroidales
+1.06	14	0	F	132	          Bacteroidaceae
+1.06	14	0	G	133	            Prevotella
+1.06	14	14	S	135	              Prevotella bivia
+3.24	43	0	D	160	  Viruses
+3.24	43	0	P	161	    Pisuviricota
+3.24	43	0	C	162	      Pisoniviricetes
+3.24	43	0	O	163	        Nidovirales
+3.24	43	0	F	164	          Coronaviridae
+3.24	43	0	G	165	            Betacoronavirus
+3.24	43	43	S	341128742	              Betacoronavirus pandemicum

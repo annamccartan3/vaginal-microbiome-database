@@ -1,0 +1,15 @@
+# local settings (paths, bucket names, instance IDs)
+config.sh
+
+# data and outputs
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.sra
+*.kreport
+*.breport
+work/
+
+# Databases: everything in databases/ except its README (see databases/README.md)
+databases/*
+!databases/README.md

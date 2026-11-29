@@ -1,0 +1,27 @@
+100.00	1072	0	R	1	root
+97.48	1045	0	D	100	  Bacteria
+88.99	954	0	P	101	    Bacillota
+88.99	954	0	C	102	      Bacilli
+88.99	954	0	O	103	        Lactobacillales
+87.22	935	0	F	104	          Lactobacillaceae
+48.69	522	0	G	105	            Lactobacillus
+40.95	439	439	S	108	              Lactobacillus jensenii
+7.74	83	83	S	106	              Lactobacillus crispatus
+38.53	413	0	G	110	            Limosilactobacillus
+38.53	413	413	S	111	              Limosilactobacillus vaginalis
+1.77	19	0	F	112	          Streptococcaceae
+1.77	19	0	G	113	            Streptococcus
+1.77	19	19	S	114	              Streptococcus agalactiae
+8.49	91	0	P	115	    Actinomycetota
+8.49	91	0	C	116	      Actinomycetes
+8.49	91	0	O	117	        Actinomycetales
+8.49	91	0	F	118	          Bifidobacteriaceae
+8.49	91	0	G	119	            Bifidobacterium
+8.49	91	91	S	122	              Bifidobacterium leopoldii
+2.52	27	0	D	160	  Viruses
+2.52	27	0	P	161	    Pisuviricota
+2.52	27	0	C	162	      Pisoniviricetes
+2.52	27	0	O	163	        Nidovirales
+2.52	27	0	F	164	          Coronaviridae
+2.52	27	0	G	165	            Betacoronavirus
+2.52	27	27	S	341128742	              Betacoronavirus pandemicum

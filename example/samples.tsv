@@ -1,0 +1,67 @@
+run_accession	biosample	sample_label	bioproject	publication	country	geographic_region	sequencing_instrument	sequencer_bin	sex	age_years	bmi	pregnant	body_site	ethnicity	cst
+EXR001	EXSAMN00001	EXPRJ01-01	EXPRJ01	Synthetic example 1	Canada	North America	Illumina NovaSeq 6000	Illumina NovaSeq	F	31	24.4	Y	vagina	NA	I
+EXR002	EXSAMN00002	EXPRJ01-02	EXPRJ01	Synthetic example 1	Canada	North America	Illumina NovaSeq 6000	Illumina NovaSeq	F	25	23.6	Y	vagina	NA	III
+EXR003	EXSAMN00003	EXPRJ01-03	EXPRJ01	Synthetic example 1	Canada	North America	Illumina NovaSeq 6000	Illumina NovaSeq	F	53	23.3	N	vagina	NA	IV
+EXR004	EXSAMN00004	EXPRJ01-04	EXPRJ01	Synthetic example 1	Canada	North America	Illumina NovaSeq 6000	Illumina NovaSeq	F	28	27.6	Y	vagina	NA	I
+EXR005	EXSAMN00005	EXPRJ01-05	EXPRJ01	Synthetic example 1	Canada	North America	Illumina NovaSeq 6000	Illumina NovaSeq	F	39	24.6	N	vagina	NA	IV
+EXR006	EXSAMN00006	EXPRJ01-06	EXPRJ01	Synthetic example 1	Canada	North America	Illumina NovaSeq 6000	Illumina NovaSeq	F	61	32.6	N	vagina	NA	II
+EXR007	EXSAMN00007	EXPRJ01-07	EXPRJ01	Synthetic example 1	Canada	North America	Illumina NovaSeq 6000	Illumina NovaSeq	F	27	20.8	Y	vagina	NA	III
+EXR008	EXSAMN00008	EXPRJ01-08	EXPRJ01	Synthetic example 1	Canada	North America	Illumina NovaSeq 6000	Illumina NovaSeq	F	20	24.5	Y	vagina	NA	III
+EXR009	EXSAMN00009	EXPRJ01-09	EXPRJ01	Synthetic example 1	Canada	North America	Illumina NovaSeq 6000	Illumina NovaSeq	F	30	24.1	N	vagina	NA	III
+EXR010	EXSAMN00010	EXPRJ01-10	EXPRJ01	Synthetic example 1	Canada	North America	Illumina NovaSeq 6000	Illumina NovaSeq	F	29	19.6	Y	vagina	NA	IV
+EXR011	EXSAMN00011	EXPRJ01-11	EXPRJ01	Synthetic example 1	Canada	North America	Illumina NovaSeq 6000	Illumina NovaSeq	F	24	18.9	Y	vagina	NA	III
+EXR012	EXSAMN00012	EXPRJ01-12	EXPRJ01	Synthetic example 1	Canada	North America	Illumina NovaSeq 6000	Illumina NovaSeq	F	23	21.0	Y	vagina	NA	I
+EXR013	EXSAMN00013	EXPRJ01-13	EXPRJ01	Synthetic example 1	Canada	North America	Illumina NovaSeq 6000	Illumina NovaSeq	F	32	18.0	Y	vagina	NA	III
+EXR014	EXSAMN00014	EXPRJ01-14	EXPRJ01	Synthetic example 1	Canada	North America	Illumina NovaSeq 6000	Illumina NovaSeq	F	20	20.1	Y	vagina	NA	III
+EXR015	EXSAMN00015	EXPRJ01-15	EXPRJ01	Synthetic example 1	Canada	North America	Illumina NovaSeq 6000	Illumina NovaSeq	F	26	30.4	Y	vagina	NA	I
+EXR016	EXSAMN00016	EXPRJ01-16	EXPRJ01	Synthetic example 1	Canada	North America	Illumina NovaSeq 6000	Illumina NovaSeq	F	29	31.6	Y	vagina	NA	I
+EXR017	EXSAMN00017	EXPRJ01-17	EXPRJ01	Synthetic example 1	Canada	North America	Illumina NovaSeq 6000	Illumina NovaSeq	F	28	27.2	Y	vagina	NA	II
+EXR018	EXSAMN00018	EXPRJ02-01	EXPRJ02	Synthetic example 2	Ireland	Europe	Illumina HiSeq 2500	Illumina HiSeq	F	23	28.6	Y	vagina	NA	I
+EXR019	EXSAMN00019	EXPRJ02-02	EXPRJ02	Synthetic example 2	Ireland	Europe	Illumina HiSeq 2500	Illumina HiSeq	F	25	NA	Y	vagina	NA	V
+EXR020	EXSAMN00020	EXPRJ02-03	EXPRJ02	Synthetic example 2	Ireland	Europe	Illumina HiSeq 2500	Illumina HiSeq	F	35	28.5	N	vagina	NA	II
+EXR021	EXSAMN00021	EXPRJ02-04	EXPRJ02	Synthetic example 2	Ireland	Europe	Illumina HiSeq 2500	Illumina HiSeq	F	18	24.3	N	vagina	NA	IV
+EXR022	EXSAMN00022	EXPRJ02-05	EXPRJ02	Synthetic example 2	Ireland	Europe	Illumina HiSeq 2500	Illumina HiSeq	F	28	20.3	Y	vagina	NA	III
+EXR023	EXSAMN00023	EXPRJ02-06	EXPRJ02	Synthetic example 2	Ireland	Europe	Illumina HiSeq 2500	Illumina HiSeq	F	24	24.2	Y	vagina	NA	III
+EXR024	EXSAMN00024	EXPRJ02-07	EXPRJ02	Synthetic example 2	Ireland	Europe	Illumina HiSeq 2500	Illumina HiSeq	F	22	27.1	Y	vagina	NA	I
+EXR025	EXSAMN00025	EXPRJ02-08	EXPRJ02	Synthetic example 2	Ireland	Europe	Illumina HiSeq 2500	Illumina HiSeq	F	45	23.1	N	vagina	NA	II
+EXR026	EXSAMN00026	EXPRJ02-09	EXPRJ02	Synthetic example 2	Ireland	Europe	Illumina HiSeq 2500	Illumina HiSeq	F	31	27.1	N	vagina	NA	III
+EXR027	EXSAMN00027	EXPRJ02-10	EXPRJ02	Synthetic example 2	Ireland	Europe	Illumina HiSeq 2500	Illumina HiSeq	F	41	27.4	N	vagina	NA	I
+EXR028	EXSAMN00028	EXPRJ02-11	EXPRJ02	Synthetic example 2	Ireland	Europe	Illumina HiSeq 2500	Illumina HiSeq	F	25	25.3	N	vagina	NA	IV
+EXR029	EXSAMN00029	EXPRJ02-12	EXPRJ02	Synthetic example 2	Ireland	Europe	Illumina HiSeq 2500	Illumina HiSeq	F	39	NA	N	vagina	NA	IV
+EXR030	EXSAMN00030	EXPRJ02-13	EXPRJ02	Synthetic example 2	Ireland	Europe	Illumina HiSeq 2500	Illumina HiSeq	F	28	18.2	Y	vagina	NA	V
+EXR031	EXSAMN00031	EXPRJ02-14	EXPRJ02	Synthetic example 2	Ireland	Europe	Illumina HiSeq 2500	Illumina HiSeq	F	52	22.4	N	vagina	NA	IV
+EXR032	EXSAMN00032	EXPRJ02-15	EXPRJ02	Synthetic example 2	Ireland	Europe	Illumina HiSeq 2500	Illumina HiSeq	F	20	27.1	Y	vagina	NA	V
+EXR033	EXSAMN00033	EXPRJ02-16	EXPRJ02	Synthetic example 2	Ireland	Europe	Illumina HiSeq 2500	Illumina HiSeq	M	47	NA	N	penile urethra	NA	NA
+EXR034	EXSAMN00034	EXPRJ02-17	EXPRJ02	Synthetic example 2	Ireland	Europe	Illumina HiSeq 2500	Illumina HiSeq	M	27	NA	N	penile urethra	NA	NA
+EXR035	EXSAMN00035	EXPRJ03-01	EXPRJ03	Synthetic example 3	Kenya	Africa	Illumina NextSeq 500	Illumina NextSeq	F	NA	29.5	N	vagina	NA	III
+EXR036	EXSAMN00036	EXPRJ03-02	EXPRJ03	Synthetic example 3	Kenya	Africa	Illumina NextSeq 500	Illumina NextSeq	F	56	26.7	N	vagina	NA	IV
+EXR037	EXSAMN00037	EXPRJ03-03	EXPRJ03	Synthetic example 3	Kenya	Africa	Illumina NextSeq 500	Illumina NextSeq	F	NA	26.9	N	vagina	NA	I
+EXR038	EXSAMN00038	EXPRJ03-04	EXPRJ03	Synthetic example 3	Kenya	Africa	Illumina NextSeq 500	Illumina NextSeq	F	32	27.7	Y	vagina	NA	V
+EXR039	EXSAMN00039	EXPRJ03-05	EXPRJ03	Synthetic example 3	Kenya	Africa	Illumina NextSeq 500	Illumina NextSeq	F	29	29.2	Y	vagina	NA	V
+EXR040	EXSAMN00040	EXPRJ03-06	EXPRJ03	Synthetic example 3	Kenya	Africa	Illumina NextSeq 500	Illumina NextSeq	F	30	29.1	N	vagina	NA	I
+EXR041	EXSAMN00041	EXPRJ03-07	EXPRJ03	Synthetic example 3	Kenya	Africa	Illumina NextSeq 500	Illumina NextSeq	F	22	30.9	N	vagina	NA	I
+EXR042	EXSAMN00042	EXPRJ03-08	EXPRJ03	Synthetic example 3	Kenya	Africa	Illumina NextSeq 500	Illumina NextSeq	F	29	18.2	Y	vagina	NA	V
+EXR043	EXSAMN00043	EXPRJ03-09	EXPRJ03	Synthetic example 3	Kenya	Africa	Illumina NextSeq 500	Illumina NextSeq	F	25	21.2	N	vagina	NA	III
+EXR044	EXSAMN00044	EXPRJ03-10	EXPRJ03	Synthetic example 3	Kenya	Africa	Illumina NextSeq 500	Illumina NextSeq	F	48	30.4	N	vagina	NA	V
+EXR045	EXSAMN00045	EXPRJ03-11	EXPRJ03	Synthetic example 3	Kenya	Africa	Illumina NextSeq 500	Illumina NextSeq	F	59	30.8	N	vagina	NA	IV
+EXR046	EXSAMN00046	EXPRJ03-12	EXPRJ03	Synthetic example 3	Kenya	Africa	Illumina NextSeq 500	Illumina NextSeq	F	30	20.5	Y	vagina	NA	V
+EXR047	EXSAMN00047	EXPRJ03-13	EXPRJ03	Synthetic example 3	Kenya	Africa	Illumina NextSeq 500	Illumina NextSeq	F	24	18.2	Y	vagina	NA	V
+EXR048	EXSAMN00048	EXPRJ03-14	EXPRJ03	Synthetic example 3	Kenya	Africa	Illumina NextSeq 500	Illumina NextSeq	F	26	30.2	Y	vagina	NA	I
+EXR049	EXSAMN00049	EXPRJ03-15	EXPRJ03	Synthetic example 3	Kenya	Africa	Illumina NextSeq 500	Illumina NextSeq	F	23	24.1	Y	vagina	NA	III
+EXR050	EXSAMN00050	EXPRJ03-16	EXPRJ03	Synthetic example 3	Kenya	Africa	Illumina NextSeq 500	Illumina NextSeq	F	59	26.6	N	vagina	NA	II
+EXR051	EXSAMN00051	EXPRJ04-01	EXPRJ04	Synthetic example 4	Japan	Asia	Illumina HiSeq 4000	Illumina HiSeq	F	30	29.4	Y	vagina	NA	I
+EXR052	EXSAMN00052	EXPRJ04-02	EXPRJ04	Synthetic example 4	Japan	Asia	Illumina HiSeq 4000	Illumina HiSeq	F	52	24.5	N	vagina	NA	IV
+EXR053	EXSAMN00053	EXPRJ04-03	EXPRJ04	Synthetic example 4	Japan	Asia	Illumina HiSeq 4000	Illumina HiSeq	F	52	28.8	N	vagina	NA	I
+EXR054	EXSAMN00054	EXPRJ04-04	EXPRJ04	Synthetic example 4	Japan	Asia	Illumina HiSeq 4000	Illumina HiSeq	F	25	23.7	N	vagina	NA	III
+EXR055	EXSAMN00055	EXPRJ04-05	EXPRJ04	Synthetic example 4	Japan	Asia	Illumina HiSeq 4000	Illumina HiSeq	F	25	27.7	Y	vagina	NA	V
+EXR056	EXSAMN00056	EXPRJ04-06	EXPRJ04	Synthetic example 4	Japan	Asia	Illumina HiSeq 4000	Illumina HiSeq	F	23	26.8	Y	vagina	NA	I
+EXR057	EXSAMN00057	EXPRJ04-07	EXPRJ04	Synthetic example 4	Japan	Asia	Illumina HiSeq 4000	Illumina HiSeq	F	29	23.6	Y	vagina	NA	I
+EXR058	EXSAMN00058	EXPRJ04-08	EXPRJ04	Synthetic example 4	Japan	Asia	Illumina HiSeq 4000	Illumina HiSeq	F	21	NA	Y	vagina	NA	I
+EXR059	EXSAMN00059	EXPRJ04-09	EXPRJ04	Synthetic example 4	Japan	Asia	Illumina HiSeq 4000	Illumina HiSeq	F	54	24.0	N	vagina	NA	I
+EXR060	EXSAMN00060	EXPRJ04-10	EXPRJ04	Synthetic example 4	Japan	Asia	Illumina HiSeq 4000	Illumina HiSeq	F	30	NA	Y	vagina	NA	IV
+EXR061	EXSAMN00061	EXPRJ04-11	EXPRJ04	Synthetic example 4	Japan	Asia	Illumina HiSeq 4000	Illumina HiSeq	F	24	26.2	Y	vagina	NA	II
+EXR062	EXSAMN00062	EXPRJ04-12	EXPRJ04	Synthetic example 4	Japan	Asia	Illumina HiSeq 4000	Illumina HiSeq	F	37	18.5	N	vagina	NA	III
+EXR063	EXSAMN00063	EXPRJ04-13	EXPRJ04	Synthetic example 4	Japan	Asia	Illumina HiSeq 4000	Illumina HiSeq	F	20	21.7	Y	vagina	NA	I
+EXR064	EXSAMN00064	EXPRJ04-14	EXPRJ04	Synthetic example 4	Japan	Asia	Illumina HiSeq 4000	Illumina HiSeq	F	22	34.1	Y	vagina	NA	III
+EXR065	EXSAMN00065	EXPRJ04-15	EXPRJ04	Synthetic example 4	Japan	Asia	Illumina HiSeq 4000	Illumina HiSeq	F	NA	NA	N	vagina	NA	I
+EXR066	EXSAMN00066	EXPRJ04-16	EXPRJ04	Synthetic example 4	Japan	Asia	Illumina HiSeq 4000	Illumina HiSeq	F	22	23.7	Y	vagina	NA	IV

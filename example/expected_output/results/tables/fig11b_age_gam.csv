@@ -1,0 +1,17 @@
+"model","term","edf","p_value","n"
+"Bifidobacterium","s(Age)",1.00000315328107,0.000155448311420836,57
+"Bifidobacterium","s(BioProject)",0.000101169355822521,0.920020589892044,57
+"Bifidobacterium","s(SequencerBin)",5.80443115302755e-05,0.835056335933492,57
+"Bifidobacterium","s(Geography)",0.000101169355826548,0.920020589892045,57
+"Bifidobacterium leopoldii","s(Age)",1.39995857104832,0.000751348030402998,57
+"Bifidobacterium leopoldii","s(BioProject)",0.244563399563318,0.361494137535868,57
+"Bifidobacterium leopoldii","s(SequencerBin)",0.41752188387529,0.299997429666296,57
+"Bifidobacterium leopoldii","s(Geography)",0.244563399563514,0.361494137535837,57
+"Bifidobacterium swidsinskii","s(Age)",2.09337643408675,0.000437067145717451,57
+"Bifidobacterium swidsinskii","s(BioProject)",0.000224501497174566,0.590012985233281,57
+"Bifidobacterium swidsinskii","s(SequencerBin)",0.847938009211354,0.195715061760086,57
+"Bifidobacterium swidsinskii","s(Geography)",0.000224501497167813,0.59001298523328,57
+"Bifidobacterium vaginale","s(Age)",1.00019054904168,0.012772191806508,57
+"Bifidobacterium vaginale","s(BioProject)",0.000117303798249189,0.671045230544892,57
+"Bifidobacterium vaginale","s(SequencerBin)",1.01920023253352,0.135752177992167,57
+"Bifidobacterium vaginale","s(Geography)",0.000117303798253422,0.671045230544425,57

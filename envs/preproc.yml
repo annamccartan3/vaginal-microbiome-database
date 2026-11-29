@@ -1,0 +1,24 @@
+# Conda environment for the read pre-processing pipeline (preprocessing/,
+# setup.sh, and `bash example/run_example.sh preprocess`).
+# Create with:  conda env create -f envs/preproc.yml
+# Use with:     conda activate preproc
+# Versions are left to the solver; the versions used in the thesis are listed in
+# preprocessing/README.md, "Requirements".
+name: preproc
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults          # never mix in Anaconda's 'defaults' channel
+dependencies:
+  - entrez-direct     # 00 download: list SRA runs
+  - sra-tools         # 00 download: prefetch, fasterq-dump
+  - fastqc            # 01 quality reports
+  - multiqc           # 01 per-project summary
+  - cutadapt          # 03 adapter and N removal
+  - kneaddata         # 05 decontamination wrapper
+  - bowtie2           # 05 alignment to the decontamination indexes
+  - trimmomatic       # 05 quality trimming
+  - bbmap             # 06 repair.sh, fuse.sh (BBTools)
+  - kraken2           # 06 classification
+  - bracken           # 06 abundance re-estimation
+  - pigz              # parallel compression

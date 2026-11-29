@@ -1,0 +1,18 @@
+bioproject	publication	country	geographic_region	instrument	raw_runs	qf_samples_table1	mean_read_depth_table1	pregnant_Y	pregnant_N	n_with_age	n_with_bmi
+PRJEB24147	Li et al. (2018)	China	Asia	Illumina HiSeq 4000	52	35	337603.4	0	52	52	52
+PRJEB51898	Li et al. (2024)	China	Asia	Illumina NovaSeq 6000	44	37	1381856.4	0	44	44	43
+PRJEB59811	Baud et al. (2023)	France	Europe	Illumina NovaSeq 6000	749	566	1438546.3	749	0	0	747
+PRJNA208535	Williams et al. (2025)	USA	NorthAmerica	Illumina NovaSeq 6000	275	268	7979945	0	275	275	0
+PRJNA275349	Lloyd-Price et al. (2017)	USA	NorthAmerica	Illumina HiSeq 2000	25	23	406313.7	0	25	25	25
+PRJNA288562	Goltsman et al. (2018)	USA	NorthAmerica	454 GS FLX Titanium	101	80	433778	101	0	101	0
+PRJNA352475	Ferretti et al. (2018)	Italy	Europe	Illumina HiSeq 2500	19	16	1466854.4	19	0	16	19
+PRJNA379120	Wampach et al. (2018)	Luxembourg	Europe	Illumina HiSeq 2500	11	10	322523.4	11	0	11	0
+PRJNA48479	Lloyd-Price et al. (2017)	USA	NorthAmerica	Illumina HiSeq 2000	59	52	1196904.3	0	59	54	54
+PRJNA576566	Yang et al. (2020)	China	Asia	Illumina HiSeq X Ten	66	62	3515785.3	0	66	0	0
+PRJNA639592	Tortelli et al. (2021)	USA	NorthAmerica	Illumina NextSeq 500	197	197	1106761.8	197	0	197	0
+PRJNA701480	Wilson et al. (2021)	New Zealand	Oceania	Illumina NovaSeq 6000	20	20	1694949.6	20	0	20	0
+PRJNA707585	Muzny et al. (2018)	USA	NorthAmerica	Illumina HiSeq 4000	24	24	1672793.2	0	24	24	0
+PRJNA762089	Castillo et al. (2019)	Zambia	Africa	Illumina NovaSeq 6000	275	255	9268712.7	275	0	0	0
+PRJNA779415	France et al. (2022b)	USA	NorthAmerica	Illumina HiSeq 4000	47	46	6055629.7	0	47	44	0
+PRJNA797778	France et al. (2022c)	USA	NorthAmerica	Illumina MiSeq	362	357	7196025.2	162	200	362	0
+PRJNA798061	Carter et al. (2024)	USA	NorthAmerica	Illumina NovaSeq 6000	142	136	6444438.3	0	142	137	0

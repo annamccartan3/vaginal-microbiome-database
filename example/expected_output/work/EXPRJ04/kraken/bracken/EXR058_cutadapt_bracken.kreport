@@ -1,0 +1,12 @@
+100.00	1114	0	R	1	root
+100.00	1114	0	D	100	  Bacteria
+100.00	1114	0	P	101	    Bacillota
+100.00	1114	0	C	102	      Bacilli
+100.00	1114	0	O	103	        Lactobacillales
+100.00	1114	0	F	104	          Lactobacillaceae
+97.31	1084	0	G	105	            Lactobacillus
+93.00	1036	1036	S	106	              Lactobacillus crispatus
+3.32	37	37	S	107	              Lactobacillus iners
+0.99	11	11	S	108	              Lactobacillus jensenii
+2.69	30	0	G	110	            Limosilactobacillus
+2.69	30	30	S	111	              Limosilactobacillus vaginalis

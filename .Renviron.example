@@ -1,0 +1,15 @@
+# Copy this file to .Renviron (ignored by git) and fill in the paths for your
+# machine. Restart R after editing. Leave a line commented out to use the default.
+
+# Folder with the pipeline output, one <BioProject>/kraken/bracken/ per project:
+# WORK_DIR in preprocessing/config.sh (default: ./work)
+# VMB_BRACKEN_DIR=/path/to/your/work
+
+# Folder for bracken_phyloseqs/ and the intermediate .rds files (default: ./data)
+# VMB_DATA_DIR=/path/to/your/data
+
+# Folder for figures, tables and MaAsLin2 output (default: ./results)
+# VMB_RESULT_DIR=/path/to/your/results
+
+# Sample metadata table, including the cst column (default: ./samples.tsv)
+# VMB_METADATA=/path/to/your/samples.tsv

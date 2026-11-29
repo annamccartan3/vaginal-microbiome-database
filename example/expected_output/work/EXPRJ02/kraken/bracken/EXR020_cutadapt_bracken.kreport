@@ -1,0 +1,14 @@
+100.00	1034	0	R	1	root
+100.00	1034	0	D	100	  Bacteria
+100.00	1034	0	P	101	    Bacillota
+100.00	1034	0	C	102	      Bacilli
+100.00	1034	0	O	103	        Lactobacillales
+83.75	866	0	F	104	          Lactobacillaceae
+82.21	850	0	G	105	            Lactobacillus
+80.95	837	837	S	109	              Lactobacillus gasseri
+1.26	13	13	S	107	              Lactobacillus iners
+1.55	16	0	G	110	            Limosilactobacillus
+1.55	16	16	S	111	              Limosilactobacillus vaginalis
+16.25	168	0	F	112	          Streptococcaceae
+16.25	168	0	G	113	            Streptococcus
+16.25	168	168	S	114	              Streptococcus agalactiae

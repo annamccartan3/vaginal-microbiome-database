@@ -1,0 +1,9 @@
+"model","term","edf","p_value","n"
+"Lactobacillus","s(Age)",1.00028051233186,0.0105179869787541,57
+"Lactobacillus","s(BioProject)",1.00513205998767,0.221150589281603,57
+"Lactobacillus","s(SequencerBin)",0.000188506228454127,0.427725783796708,57
+"Lactobacillus","s(Geography)",1.00513206000849,0.22115058927752,57
+"Lactobacillus crispatus","s(Age)",1.0000329192661,0.232039026636821,57
+"Lactobacillus crispatus","s(BioProject)",1.0345645117385,0.229102173253717,57
+"Lactobacillus crispatus","s(SequencerBin)",4.64244579947641e-05,0.872642844891626,57
+"Lactobacillus crispatus","s(Geography)",1.03456451313394,0.229102172973818,57

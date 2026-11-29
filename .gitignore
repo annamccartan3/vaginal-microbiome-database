@@ -1,0 +1,33 @@
+# The read pre-processing pipeline has its own preprocessing/.gitignore.
+
+# Local settings (machine-specific paths)
+.Renviron
+*.Renviron
+!.Renviron.example
+
+# Input data, pipeline intermediate files and outputs (created by setup.sh;
+# see README.md, "Setup"). The leading "/" limits these to the repository root,
+# so example/expected_output/results/ and .../work/ stay tracked.
+/data/
+/results/
+/work/
+example/output/
+
+# Credentials (never commit)
+.aws/
+*.pem
+.env
+
+# R and Python session files
+.Rhistory
+.Rapp.history
+.RData
+.Rproj.user/
+__pycache__/
+
+# OS / editor clutter
+.DS_Store
+.vscode/
+.idea/
+*.save
+*~

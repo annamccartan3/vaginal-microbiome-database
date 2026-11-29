@@ -1,0 +1,20 @@
+100.00	1221	0	R	1	root
+100.00	1221	0	D	100	  Bacteria
+97.13	1186	0	P	101	    Bacillota
+97.13	1186	0	C	102	      Bacilli
+97.13	1186	0	O	103	        Lactobacillales
+94.02	1148	0	F	104	          Lactobacillaceae
+85.18	1040	0	G	105	            Lactobacillus
+77.97	952	952	S	106	              Lactobacillus crispatus
+7.21	88	88	S	107	              Lactobacillus iners
+8.85	108	0	G	110	            Limosilactobacillus
+8.85	108	108	S	111	              Limosilactobacillus vaginalis
+3.11	38	0	F	112	          Streptococcaceae
+3.11	38	0	G	113	            Streptococcus
+3.11	38	38	S	114	              Streptococcus agalactiae
+2.87	35	0	P	115	    Actinomycetota
+2.87	35	0	C	124	      Coriobacteriia
+2.87	35	0	O	125	        Coriobacteriales
+2.87	35	0	F	126	          Atopobiaceae
+2.87	35	0	G	127	            Fannyhessea
+2.87	35	35	S	128	              Fannyhessea vaginae

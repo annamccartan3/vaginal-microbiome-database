@@ -1,0 +1,17 @@
+"model","term","edf","p_value","n"
+"Lactobacillus [Pregnant = N]","s(Age)",1.00002011850787,0.32005150597412,23
+"Lactobacillus [Pregnant = N]","s(BioProject)",0.404422274022759,0.350411303549492,23
+"Lactobacillus [Pregnant = N]","s(SequencerBin)",5.17034707469549e-06,0.97318551205934,23
+"Lactobacillus [Pregnant = N]","s(Geography)",0.404422273855714,0.350411303576996,23
+"Lactobacillus crispatus [Pregnant = N]","s(Age)",1.00001346858745,0.734264928438786,23
+"Lactobacillus crispatus [Pregnant = N]","s(BioProject)",0.508792291716004,0.332325411773954,23
+"Lactobacillus crispatus [Pregnant = N]","s(SequencerBin)",3.13076333635141e-05,0.751721955405526,23
+"Lactobacillus crispatus [Pregnant = N]","s(Geography)",0.508792292897918,0.332325411572026,23
+"Lactobacillus [Pregnant = Y]","s(Age)",1.00001120987456,0.277265528675234,34
+"Lactobacillus [Pregnant = Y]","s(BioProject)",7.54289493311307e-05,0.738313775255699,34
+"Lactobacillus [Pregnant = Y]","s(SequencerBin)",1.79310625489897,0.0011386773483566,34
+"Lactobacillus [Pregnant = Y]","s(Geography)",7.54289492926786e-05,0.738313775796123,34
+"Lactobacillus crispatus [Pregnant = Y]","s(Age)",1.00002040693874,0.960889482008895,34
+"Lactobacillus crispatus [Pregnant = Y]","s(BioProject)",0.904929062887841,0.24859549406217,34
+"Lactobacillus crispatus [Pregnant = Y]","s(SequencerBin)",5.37472349815581e-05,0.603578125549202,34
+"Lactobacillus crispatus [Pregnant = Y]","s(Geography)",0.904929057117764,0.248595495151096,34
